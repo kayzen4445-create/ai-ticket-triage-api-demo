@@ -1,0 +1,10 @@
+{
+  "name": "ai-ticket-triage-api-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-initiated backend API demo for deterministic ticket triage and signed webhooks.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
